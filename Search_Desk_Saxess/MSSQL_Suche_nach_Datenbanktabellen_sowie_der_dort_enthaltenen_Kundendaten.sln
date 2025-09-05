@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33627.172
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MSSQL_Suche_nach_Datenbanktabellen_sowie_der_dort_enthaltenen_Kundendaten", "WindowsFormsApp1\MSSQL_Suche_nach_Datenbanktabellen_sowie_der_dort_enthaltenen_Kundendaten.csproj", "{8E78ADED-CE28-4ECB-B105-FA39AC062663}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8E78ADED-CE28-4ECB-B105-FA39AC062663}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E78ADED-CE28-4ECB-B105-FA39AC062663}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E78ADED-CE28-4ECB-B105-FA39AC062663}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E78ADED-CE28-4ECB-B105-FA39AC062663}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FC218B8A-F937-47A0-97D3-4CEBF00D18DA}
+	EndGlobalSection
+EndGlobal
