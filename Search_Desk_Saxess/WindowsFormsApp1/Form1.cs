@@ -173,8 +173,17 @@ namespace WindowsFormsApp1
                 {
                     if (CB_Benutzername.Text != "" && TB_Kennwort.Text != "" &&
                         TB_Kennwort.Text.Length >= 6 && TB_Kennwort.Text.Length <= 15 &&
-                        TB_Kennwort.Text == @"De1§Fg2$")    //Benutzername und Passwort (aus 6 bis 15 Zeichen) eingetragen, 
-                    {                                       //Passwort aus Groß- und Kleinbuchstaben, Zahlen und Sonderzeichen 
+                        TB_Kennwort.Text == @"De1§Fg2$")    //Benutzername und Passwort (aus 6 bis 15 Zeichen) eingetragen,
+                      //Passwort aus Groß- und Kleinbuchstaben, Zahlen und Sonderzeichen
+                      
+                      /*Die Saxess Software GmbH verwendete ein kurzes, einfaches Passwort, 
+                        welches nicht alle möglichen Arten von Zeichen enthielt und damit nach den jetzigen Richtlinien in der IT 
+                        bzgl. Datensicherheit als unsicher gilt. Das Passwort De1§Fg2$, welches ich mir dafür
+                        ausgedacht habe, wäre da besser geeignet. 
+                        Selbst wenn bei Saxess dieses Passwort verwendet werden könnte und funktionieren würde, würde der Zugriff auf die 
+                        Daten und auf das zweite Fenster innerhalb dieser Anwendung nur vom Unternehmen aus möglich, da man außerhalb 
+                        von Saxess zum dortigen MSSQL-Server keinen Zugang bzw. Zugriff hat. */
+                    {                                       
                         MSSQL_Server_Verbindung();
                     }
 
@@ -197,3 +206,4 @@ namespace WindowsFormsApp1
         }
     }
 }
+
